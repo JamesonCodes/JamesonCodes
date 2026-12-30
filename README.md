@@ -18,12 +18,12 @@ My background is in sales operations. I start by watching how reps spend their t
 
 | Project | What I built |
 | --- | --- |
-| [**AI-Native Sales Email System**](https://github.com/JamesonCodes/project-showcase/tree/main/projects/ai-native-email-system) | I identified 195 jobs in sales email to guide the system’s design. Routing is live. I’ve tested the Reply Agent offline and left it switched off. A proposed learning loop would use customer outcomes to recommend the next best action. |
-| [**Quote Agent**](https://github.com/JamesonCodes/project-showcase/tree/main/projects/quote-agent) | Sales reps use this production agent in Front to prepare priced quotes for review. In my expanded rollout evaluation, reps left **121 of 169 quotes** unchanged. |
+| [**AI-Native Sales Email System**](https://github.com/JamesonCodes/project-showcase/tree/main/projects/ai-native-email-system) | I’m building a system around **195 sales jobs** that routes incoming email and uses tools to prepare replies for human review. Routing is live, and the Reply Agent remains offline. A proposed learning loop would use customer outcomes to recommend the next best action. |
+| [**Quote Agent**](https://github.com/JamesonCodes/project-showcase/tree/main/projects/quote-agent) | I built an AI agent that lets sales reps prepare priced quotes directly from their inbox. In a production rollout review, reps left **121 of 169 quotes** unchanged. |
 | [**Sales Capacity Planner**](https://github.com/JamesonCodes/project-showcase/tree/main/projects/sales-capacity-planner) | An internal tool that combines activity data, AI email classification, and time studies to estimate account workload and team capacity. |
 | [**Sock Scout**](https://github.com/JamesonCodes/project-showcase/tree/main/projects/sock-scout) | Text and image search across more than 100,000 creative assets. PostHog recorded **1,000+ searches per week**. |
-| [**Portal+ Assist**](https://github.com/JamesonCodes/project-showcase/tree/main/projects/portal-plus-assist) | A Front plugin for looking up projects and reviewing AI-drafted design briefs. Teammates submitted **over 1,500 design tasks** through it from August 1 to October 16, 2026. |
-| [**Sample Hub**](https://github.com/JamesonCodes/project-showcase/tree/main/projects/sample-hub) | I built this Front plugin in one week so reps could request samples in HubSpot. It accounted for **about 54% of sample submissions** from January 5 to October 14, 2026. |
+| [**Portal+ Assist**](https://github.com/JamesonCodes/project-showcase/tree/main/projects/portal-plus-assist) | A Front plugin for project lookup and AI-assisted design briefs. Teammates submitted **over 1,500 design tasks** through it between August and October 2026. |
+| [**Sample Hub**](https://github.com/JamesonCodes/project-showcase/tree/main/projects/sample-hub) | I built this Front plugin in one week so reps could request samples in HubSpot. It accounted for **about 54% of sample submissions** between January and October 2026. |
 
 Each case study covers my contribution, how the system works, and what the results can tell us.
 
